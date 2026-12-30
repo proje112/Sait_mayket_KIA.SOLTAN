@@ -6,18 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b1220">
 
-<title>KIA SOLTAN | وب‌سایت رسمی توسعه‌دهنده</title>
+<title>KIA SOLTAN | وب‌سایت رسمی</title>
 
-<meta name="description" content="وب‌سایت KIA SOLTAN؛ معرفی بازی‌ها، برنامه‌های اندرویدی، محصولات نرم‌افزاری و خدمات پشتیبانی.">
+<meta name="description" content="وب‌سایت رسمی KIA SOLTAN؛ توسعه‌دهنده بازی‌ها و برنامه‌های نرم‌افزاری. ارتباط با پشتیبانی و ارسال پیشنهادها.">
 <meta name="author" content="KIA SOLTAN">
 <meta name="robots" content="index, follow">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="KIA SOLTAN | بازی و برنامه">
-<meta property="og:description" content="معرفی بازی‌ها و برنامه‌های توسعه‌یافته توسط KIA SOLTAN">
-<meta property="og:image" content="hide-and-seek-icon.webp">
-
-<link rel="icon" type="image/webp" href="hide-and-seek-icon.webp">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,11 +19,9 @@
 <style>
 :root {
   --bg: #0b1220;
-  --bg2: #101b2c;
-  --card: #142237;
-  --card2: #1a2a40;
+  --surface: #142237;
+  --surface2: #1a2a40;
   --green: #20d391;
-  --green2: #12a875;
   --white: #f5f8fc;
   --muted: #a7b5c8;
   --border: rgba(255,255,255,.09);
@@ -63,12 +54,8 @@ button, input, textarea {
   font-family: inherit;
 }
 
-button {
-  cursor: pointer;
-}
-
 .container {
-  width: min(1120px, 91%);
+  width: min(1050px, 91%);
   margin: auto;
 }
 
@@ -76,34 +63,28 @@ section {
   padding: 85px 0;
 }
 
-.muted {
-  color: var(--muted);
-}
-
 /* HEADER */
 
 header {
   position: sticky;
   top: 0;
-  z-index: 1000;
-  background: rgba(11,18,32,.94);
-  backdrop-filter: blur(16px);
+  z-index: 100;
+  background: rgba(11,18,32,.95);
+  backdrop-filter: blur(15px);
   border-bottom: 1px solid var(--border);
 }
 
 .nav {
-  min-height: 76px;
+  min-height: 75px;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  align-items: center;
 }
 
 .logo {
-  font-size: 23px;
+  font-size: 24px;
   font-weight: 900;
   letter-spacing: 1px;
-  white-space: nowrap;
 }
 
 .logo span {
@@ -113,13 +94,9 @@ header {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
-  font-size: 13px;
+  gap: 27px;
   color: var(--muted);
-}
-
-.nav-links a {
-  transition: .2s;
+  font-size: 13px;
 }
 
 .nav-links a:hover {
@@ -128,70 +105,25 @@ header {
 
 .menu-btn {
   display: none;
-  background: var(--card);
-  border: 1px solid var(--border);
+  background: var(--surface);
   color: white;
+  border: 1px solid var(--border);
   padding: 7px 13px;
   border-radius: 9px;
   font-size: 20px;
 }
 
-/* BUTTONS */
-
-.btn {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  padding: 11px 23px;
-  border-radius: 10px;
-  font-size: 14px;
-  font-weight: 700;
-  border: 1px solid transparent;
-  transition: .25s;
-}
-
-.btn-green {
-  background: var(--green);
-  color: #071b13;
-}
-
-.btn-green:hover {
-  background: #54e6ad;
-  transform: translateY(-2px);
-}
-
-.btn-outline {
-  border-color: var(--border);
-  color: white;
-}
-
-.btn-outline:hover {
-  border-color: var(--green);
-  color: var(--green);
-}
-
 /* HERO */
 
 .hero {
-  min-height: 550px;
+  min-height: 510px;
   display: flex;
   align-items: center;
-  overflow: hidden;
   position: relative;
+  overflow: hidden;
   background:
     radial-gradient(ellipse at 85% 20%,rgba(32,211,145,.17),transparent 40%),
     radial-gradient(ellipse at 10% 90%,rgba(25,112,210,.15),transparent 40%);
-}
-
-.hero::after {
-  content: "KIA";
-  position: absolute;
-  left: -20px;
-  bottom: -125px;
-  font-size: 310px;
-  font-weight: 900;
-  color: rgba(255,255,255,.018);
-  pointer-events: none;
 }
 
 .hero-content {
@@ -205,16 +137,16 @@ header {
   color: var(--green);
   background: rgba(32,211,145,.1);
   border: 1px solid rgba(32,211,145,.25);
-  border-radius: 40px;
+  border-radius: 30px;
   padding: 5px 15px;
   font-size: 12px;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 .hero h1 {
-  font-size: clamp(35px,6vw,61px);
+  font-size: clamp(36px,6vw,60px);
   font-weight: 900;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .hero h1 span {
@@ -222,7 +154,7 @@ header {
 }
 
 .hero p {
-  max-width: 610px;
+  max-width: 600px;
   color: var(--muted);
   font-size: 15px;
   margin-top: 15px;
@@ -235,22 +167,36 @@ header {
   margin-top: 28px;
 }
 
-.hero-stats {
-  display: flex;
-  gap: 35px;
-  margin-top: 45px;
-  flex-wrap: wrap;
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 11px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: .2s;
 }
 
-.stat strong {
-  display: block;
-  font-size: 24px;
+.btn-green {
+  background: var(--green);
+  color: #071b13;
+  border: none;
+}
+
+.btn-green:hover {
+  background: #54e6ad;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  color: white;
+}
+
+.btn-outline:hover {
+  border-color: var(--green);
   color: var(--green);
-}
-
-.stat span {
-  color: var(--muted);
-  font-size: 12px;
 }
 
 /* SECTION HEADING */
@@ -261,7 +207,7 @@ header {
 }
 
 .section-head h2 {
-  font-size: 29px;
+  font-size: 30px;
   font-weight: 800;
 }
 
@@ -277,14 +223,27 @@ header {
 
 /* ABOUT */
 
+.about {
+  background: #101b2c;
+}
+
+.about-intro {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  color: var(--muted);
+  font-size: 15px;
+}
+
 .about-grid {
   display: grid;
   grid-template-columns: repeat(3,1fr);
   gap: 18px;
+  margin-top: 35px;
 }
 
 .info-card {
-  background: var(--card);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 17px;
   padding: 25px;
@@ -317,121 +276,10 @@ header {
   font-size: 13px;
 }
 
-/* PRODUCTS */
-
-.products {
-  background: var(--bg2);
-}
-
-.product-card {
-  max-width: 800px;
-  margin: auto;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  overflow: hidden;
-  display: grid;
-  grid-template-columns: 280px 1fr;
-}
-
-.product-cover {
-  min-height: 290px;
-  display: grid;
-  place-items: center;
-  padding: 20px;
-  background:
-    radial-gradient(circle,rgba(32,211,145,.2),transparent 70%),
-    linear-gradient(140deg,#163d3c,#15213a);
-}
-
-.game-icon {
-  width: 195px;
-  height: 195px;
-  border-radius: 31px;
-  object-fit: cover;
-  display: block;
-  box-shadow: 0 15px 50px rgba(0,0,0,.4);
-  border: 2px solid rgba(255,255,255,.12);
-}
-
-.product-info {
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.status {
-  display: inline-block;
-  align-self: flex-start;
-  background: rgba(32,211,145,.12);
-  color: var(--green);
-  border-radius: 30px;
-  font-size: 11px;
-  padding: 4px 12px;
-  margin-bottom: 12px;
-}
-
-.product-info h3 {
-  font-size: 24px;
-}
-
-.product-info p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-top: 10px;
-}
-
-.product-details {
-  display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
-  margin-top: 17px;
-}
-
-.detail {
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.detail strong {
-  color: var(--white);
-}
-
-.product-info .actions {
-  margin-top: 20px;
-}
-
-/* FUTURE PRODUCTS */
-
-.future {
-  margin-top: 25px;
-  padding: 35px 20px;
-  text-align: center;
-  border: 1px dashed rgba(32,211,145,.4);
-  background: rgba(32,211,145,.035);
-  border-radius: 17px;
-}
-
-.future .emoji {
-  font-size: 37px;
-}
-
-.future h3 {
-  font-size: 20px;
-  margin-top: 7px;
-}
-
-.future p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-top: 6px;
-}
-
 /* SUPPORT */
 
-.contact {
-  background: var(--bg2);
+.support {
+  background: var(--bg);
 }
 
 .contact-grid {
@@ -441,14 +289,14 @@ header {
 }
 
 .contact-card {
-  background: var(--card);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 17px;
   padding: 27px;
 }
 
 .contact-card h3 {
-  font-size: 18px;
+  font-size: 19px;
 }
 
 .contact-card > p {
@@ -461,17 +309,18 @@ header {
   display: flex;
   align-items: center;
   gap: 13px;
-  margin-top: 23px;
+  margin-top: 25px;
 }
 
-.contact-item .icon {
-  width: 43px;
-  height: 43px;
+.contact-icon {
+  width: 46px;
+  height: 46px;
   display: grid;
   place-items: center;
-  border-radius: 12px;
   background: rgba(32,211,145,.1);
-  font-size: 21px;
+  border-radius: 12px;
+  font-size: 22px;
+  flex-shrink: 0;
 }
 
 .contact-item div:last-child {
@@ -484,6 +333,21 @@ header {
   color: white;
   font-size: 14px;
 }
+
+.email-link {
+  color: var(--green);
+  direction: ltr;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+/* FORM */
 
 .form-group {
   margin-top: 15px;
@@ -513,7 +377,7 @@ header {
 }
 
 .form-group textarea {
-  min-height: 115px;
+  min-height: 125px;
   resize: vertical;
 }
 
@@ -523,65 +387,27 @@ header {
   margin-top: 12px;
 }
 
-/* FAQ */
+/* PRIVACY */
 
-.faq-list {
-  max-width: 780px;
+.privacy {
+  background: #101b2c;
+}
+
+.privacy-box {
+  max-width: 850px;
   margin: auto;
-}
-
-.faq-item {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  margin-bottom: 12px;
-  overflow: hidden;
-}
-
-.faq-question {
-  width: 100%;
-  text-align: right;
-  padding: 17px;
-  background: transparent;
-  color: white;
-  border: 0;
-  display: flex;
-  justify-content: space-between;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.faq-answer {
-  display: none;
-  padding: 0 17px 17px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.faq-item.active .faq-answer {
-  display: block;
-}
-
-.faq-item.active .faq-question span {
-  color: var(--green);
-}
-
-/* LEGAL */
-
-.legal-box {
-  background: var(--card);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 15px;
-  padding: 24px;
-  margin-top: 15px;
+  padding: 25px;
 }
 
-.legal-box h3 {
-  font-size: 16px;
-  margin-bottom: 8px;
+.privacy-box h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
 }
 
-.legal-box p {
+.privacy-box p {
   color: var(--muted);
   font-size: 13px;
 }
@@ -599,9 +425,9 @@ footer {
   justify-content: center;
   gap: 22px;
   flex-wrap: wrap;
-  margin: 17px 0;
-  font-size: 12px;
+  margin: 18px 0;
   color: var(--muted);
+  font-size: 12px;
 }
 
 .footer-links a:hover {
@@ -613,25 +439,25 @@ footer p {
   font-size: 12px;
 }
 
-footer .copyright {
+.copyright {
   margin-top: 15px;
   font-size: 11px;
 }
 
-/* RESPONSIVE */
+/* MOBILE */
 
-@media(max-width:800px) {
+@media(max-width:750px) {
   .nav-links {
     display: none;
     position: absolute;
-    top: 76px;
+    top: 75px;
     right: 0;
     width: 100%;
     padding: 20px 5%;
     background: #101b2c;
     flex-direction: column;
     align-items: stretch;
-    gap: 13px;
+    gap: 14px;
     border-bottom: 1px solid var(--border);
   }
 
@@ -643,51 +469,25 @@ footer .copyright {
     display: block;
   }
 
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
+  .about-grid,
   .contact-grid {
     grid-template-columns: 1fr;
   }
 
-  .product-card {
-    grid-template-columns: 1fr;
-  }
-
-  .product-cover {
-    min-height: 245px;
-  }
-
-  .game-icon {
-    width: 165px;
-    height: 165px;
-  }
-
   .hero {
-    min-height: 500px;
+    min-height: 470px;
   }
-}
 
-@media(max-width:450px) {
   section {
     padding: 65px 0;
   }
 
   .hero h1 {
-    font-size: 36px;
-  }
-
-  .hero-stats {
-    gap: 22px;
+    font-size: 37px;
   }
 
   .section-head h2 {
     font-size: 25px;
-  }
-
-  .product-info {
-    padding: 21px;
   }
 }
 </style>
@@ -705,11 +505,9 @@ footer .copyright {
     </a>
 
     <nav class="nav-links" id="navLinks">
-      <a href="#home">خانه</a>
+      <a href="#home">صفحه اصلی</a>
       <a href="#about">درباره ما</a>
-      <a href="#products">محصولات</a>
       <a href="#support">پشتیبانی</a>
-      <a href="#faq">سؤالات متداول</a>
       <a href="#privacy">حریم خصوصی</a>
     </nav>
 
@@ -721,7 +519,7 @@ footer .copyright {
 
 <main>
 
-<!-- HERO -->
+<!-- HOME -->
 
 <section class="hero" id="home">
   <div class="container">
@@ -729,48 +527,30 @@ footer .copyright {
     <div class="hero-content">
 
       <span class="tag">
-        توسعه بازی و نرم‌افزار
+        توسعه‌دهنده بازی و برنامه
       </span>
 
       <h1>
-        دنیای خلاقیت در
+        به وب‌سایت رسمی
         <span>KIA SOLTAN</span>
+        خوش آمدید
       </h1>
 
       <p>
-        به وب‌سایت رسمی KIA SOLTAN خوش آمدید.
-        در اینجا می‌توانید با بازی‌ها و برنامه‌های
-        نرم‌افزاری ما آشنا شوید و آخرین محصولاتمان
-        را دنبال کنید.
+        KIA SOLTAN در زمینه طراحی و توسعه بازی‌ها
+        و برنامه‌های نرم‌افزاری فعالیت می‌کند.
+        هدف ما ارائه تجربه‌هایی جذاب، خلاقانه
+        و کاربردی برای کاربران است.
       </p>
 
       <div class="actions">
-        <a href="#products" class="btn btn-green">
-          مشاهده محصولات
+        <a href="#about" class="btn btn-green">
+          درباره ما
         </a>
 
         <a href="#support" class="btn btn-outline">
-          ارتباط با پشتیبانی
+          ارتباط با ما
         </a>
-      </div>
-
-      <div class="hero-stats">
-
-        <div class="stat">
-          <strong>۱</strong>
-          <span>محصول معرفی‌شده</span>
-        </div>
-
-        <div class="stat">
-          <strong>∞</strong>
-          <span>ایده‌های جدید</span>
-        </div>
-
-        <div class="stat">
-          <strong>Android</strong>
-          <span>پلتفرم هدف</span>
-        </div>
-
       </div>
 
     </div>
@@ -780,12 +560,23 @@ footer .copyright {
 
 <!-- ABOUT -->
 
-<section id="about">
+<section class="about" id="about">
   <div class="container">
 
     <div class="section-head">
       <h2>درباره <span>ما</span></h2>
       <p>با فعالیت‌های KIA SOLTAN آشنا شوید.</p>
+    </div>
+
+    <div class="about-intro">
+      <p>
+        KIA SOLTAN یک نام فعال در زمینه توسعه
+        محصولات نرم‌افزاری است. تمرکز ما بر طراحی
+        و ساخت بازی‌ها و برنامه‌های اندرویدی،
+        ارائه امکانات مناسب و بهبود تجربه کاربران است.
+        تلاش می‌کنیم با ایده‌های جدید، محصولات
+        کاربردی و سرگرم‌کننده ارائه دهیم.
+      </p>
     </div>
 
     <div class="about-grid">
@@ -794,7 +585,7 @@ footer .copyright {
         <div class="card-icon">🎮</div>
         <h3>توسعه بازی</h3>
         <p>
-          طراحی و توسعه بازی‌های سرگرم‌کننده
+          طراحی و ساخت بازی‌های سرگرم‌کننده
           برای دستگاه‌های اندرویدی.
         </p>
       </article>
@@ -803,101 +594,19 @@ footer .copyright {
         <div class="card-icon">📱</div>
         <h3>توسعه برنامه</h3>
         <p>
-          ساخت برنامه‌های نرم‌افزاری با تمرکز
-          بر کاربردپذیری و تجربه کاربران.
+          طراحی و توسعه برنامه‌های نرم‌افزاری
+          با تمرکز بر کاربردپذیری.
         </p>
       </article>
 
       <article class="info-card">
         <div class="card-icon">💡</div>
-        <h3>نوآوری و خلاقیت</h3>
+        <h3>خلاقیت و نوآوری</h3>
         <p>
-          تلاش برای ارائه ایده‌های تازه و
-          بهبود محصولات در نسخه‌های آینده.
+          تلاش برای ارائه ایده‌های تازه
+          و ارتقای کیفیت محصولات.
         </p>
       </article>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- PRODUCTS -->
-
-<section class="products" id="products">
-  <div class="container">
-
-    <div class="section-head">
-      <h2>محصولات <span>ما</span></h2>
-      <p>با بازی‌ها و برنامه‌های KIA SOLTAN آشنا شوید.</p>
-    </div>
-
-    <article class="product-card">
-
-      <div class="product-cover">
-
-        <img
-          src="hide-and-seek-icon.webp"
-          class="game-icon"
-          alt="آیکون بازی قایم‌باشک آنلاین"
-          loading="lazy"
-        >
-
-      </div>
-
-      <div class="product-info">
-
-        <span class="status">
-          در حال توسعه
-        </span>
-
-        <h3>قایم‌باشک آنلاین</h3>
-
-        <p>
-          یک بازی سرگرم‌کننده با الهام از بازی
-          کلاسیک قایم‌باشک. بازیکنان در هر دور
-          نقش‌های مختلفی دارند؛ یک بازیکن به دنبال
-          دیگران می‌گردد و سایر بازیکنان باید
-          مکان مناسبی برای مخفی شدن انتخاب کنند.
-        </p>
-
-        <div class="product-details">
-
-          <div class="detail">
-            پلتفرم: <strong>Android</strong>
-          </div>
-
-          <div class="detail">
-            سبک: <strong>سرگرمی</strong>
-          </div>
-
-          <div class="detail">
-            حالت: <strong>چندنفره</strong>
-          </div>
-
-        </div>
-
-        <div class="actions">
-          <a href="#support" class="btn btn-green">
-            اطلاعات بیشتر
-          </a>
-        </div>
-
-      </div>
-
-    </article>
-
-    <div class="future">
-
-      <div class="emoji">🚀</div>
-
-      <h3>محصولات آینده</h3>
-
-      <p>
-        بازی‌ها و برنامه‌های جدید در آینده به
-        مجموعه KIA SOLTAN اضافه خواهند شد.
-        برای اطلاع از محصولات جدید این صفحه را دنبال کنید.
-      </p>
 
     </div>
 
@@ -906,13 +615,14 @@ footer .copyright {
 
 <!-- SUPPORT -->
 
-<section class="contact" id="support">
+<section class="support" id="support">
   <div class="container">
 
     <div class="section-head">
       <h2>پشتیبانی و <span>ارتباط با ما</span></h2>
       <p>
-        پیشنهادها، انتقادات و مشکلات خود را با ما در میان بگذارید.
+        برای ارسال پیشنهاد، انتقاد یا گزارش مشکل
+        با ما در ارتباط باشید.
       </p>
     </div>
 
@@ -920,34 +630,41 @@ footer .copyright {
 
       <div class="contact-card">
 
-        <h3>راه‌های ارتباطی</h3>
+        <h3>اطلاعات تماس</h3>
 
         <p>
-          برای دریافت راهنمایی و پشتیبانی محصولات
-          می‌توانید از طریق اطلاعات تماس زیر اقدام کنید.
+          ما آماده دریافت پیام‌ها و پیشنهادهای شما هستیم.
+          از طریق ایمیل می‌توانید با ما ارتباط برقرار کنید.
         </p>
 
         <div class="contact-item">
-          <div class="icon">📧</div>
+          <div class="contact-icon">📧</div>
+
           <div>
-            <strong>ایمیل پشتیبانی</strong>
-            آدرس ایمیل به‌زودی اعلام می‌شود.
+            <strong>ایمیل رسمی پشتیبانی</strong>
+
+            <a class="email-link"
+              href="mailto:proje4047@gmail.com">
+              proje4047@gmail.com
+            </a>
           </div>
         </div>
 
         <div class="contact-item">
-          <div class="icon">👨‍💻</div>
+          <div class="contact-icon">👨‍💻</div>
+
           <div>
-            <strong>توسعه‌دهنده</strong>
+            <strong>نام توسعه‌دهنده</strong>
             KIA SOLTAN
           </div>
         </div>
 
         <div class="contact-item">
-          <div class="icon">🌐</div>
+          <div class="contact-icon">🌐</div>
+
           <div>
-            <strong>وب‌سایت</strong>
-            وب‌سایت رسمی KIA SOLTAN
+            <strong>وب‌سایت رسمی</strong>
+            KIA SOLTAN
           </div>
         </div>
 
@@ -955,24 +672,24 @@ footer .copyright {
 
       <div class="contact-card">
 
-        <h3>فرم تماس با ما</h3>
+        <h3>ارسال پیام</h3>
 
         <p>
-          پیام خود را بنویسید تا برای ارسال آماده شود.
+          اطلاعات زیر را تکمیل کنید تا پیام شما
+          در برنامه ایمیل آماده ارسال شود.
         </p>
 
         <form id="contactForm">
 
           <div class="form-group">
-            <label for="name">نام و نام خانوادگی</label>
+            <label for="name">نام شما</label>
 
             <input
               type="text"
               id="name"
               maxlength="70"
               required
-              placeholder="نام شما"
-            >
+              placeholder="نام خود را وارد کنید">
           </div>
 
           <div class="form-group">
@@ -983,30 +700,28 @@ footer .copyright {
               id="email"
               maxlength="120"
               required
-              placeholder="example@email.com"
-            >
+              placeholder="example@email.com">
           </div>
 
           <div class="form-group">
-            <label for="message">پیام شما</label>
+            <label for="message">متن پیام</label>
 
             <textarea
               id="message"
               maxlength="2000"
               required
-              placeholder="پیام خود را بنویسید..."
-            ></textarea>
+              placeholder="پیام خود را بنویسید..."></textarea>
           </div>
 
           <button type="submit"
             class="btn btn-green"
-            style="width:100%;margin-top:16px">
-            آماده‌سازی پیام
+            style="width:100%;margin-top:17px">
+            ارسال پیام از طریق ایمیل
           </button>
 
           <p class="form-note" id="formNote">
-            ایمیل پشتیبانی هنوز تنظیم نشده است.
-            در این نسخه امکان کپی پیام وجود دارد.
+            با انتخاب دکمه، برنامه ایمیل شما باز می‌شود.
+            ارسال نهایی را در برنامه ایمیل تأیید کنید.
           </p>
 
         </form>
@@ -1014,133 +729,34 @@ footer .copyright {
       </div>
 
     </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-
-<section id="faq">
-  <div class="container">
-
-    <div class="section-head">
-      <h2>سؤالات <span>متداول</span></h2>
-      <p>پاسخ به برخی از سؤالات کاربران</p>
-    </div>
-
-    <div class="faq-list">
-
-      <div class="faq-item">
-        <button class="faq-question">
-          KIA SOLTAN چه فعالیتی دارد؟
-          <span>＋</span>
-        </button>
-
-        <div class="faq-answer">
-          KIA SOLTAN در زمینه توسعه و معرفی
-          بازی‌ها و برنامه‌های نرم‌افزاری فعالیت می‌کند.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          محصولات برای چه پلتفرمی هستند؟
-          <span>＋</span>
-        </button>
-
-        <div class="faq-answer">
-          محصولات معرفی‌شده در این وب‌سایت با تمرکز
-          بر دستگاه‌های اندرویدی ارائه می‌شوند.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          چگونه از انتشار بازی‌های جدید مطلع شویم؟
-          <span>＋</span>
-        </button>
-
-        <div class="faq-answer">
-          می‌توانید این وب‌سایت را دنبال کنید.
-          اطلاعات محصولات جدید در همین صفحه اضافه خواهد شد.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          چگونه با پشتیبانی ارتباط برقرار کنیم؟
-          <span>＋</span>
-        </button>
-
-        <div class="faq-answer">
-          از بخش پشتیبانی سایت استفاده کنید.
-          آدرس ایمیل رسمی پس از تکمیل اطلاعات تماس اضافه خواهد شد.
-        </div>
-      </div>
-
-    </div>
 
   </div>
 </section>
 
-<!-- PRIVACY AND TERMS -->
+<!-- PRIVACY -->
 
-<section id="privacy">
+<section class="privacy" id="privacy">
   <div class="container">
 
     <div class="section-head">
-      <h2>قوانین و <span>حریم خصوصی</span></h2>
-      <p>اطلاعات مربوط به استفاده از وب‌سایت</p>
+      <h2>حریم <span>خصوصی</span></h2>
+      <p>اطلاعات مربوط به حریم خصوصی کاربران</p>
     </div>
 
-    <div class="legal-box">
+    <div class="privacy-box">
 
-      <h3>۱. حریم خصوصی کاربران</h3>
+      <h3>سیاست حفظ حریم خصوصی</h3>
 
       <p>
         حفظ حریم خصوصی کاربران برای KIA SOLTAN اهمیت دارد.
-        نسخه فعلی این وب‌سایت از فرم تماس دارای سرور
-        یا پایگاه داده استفاده نمی‌کند. اطلاعات واردشده
-        در فرم در سرور ذخیره نمی‌شوند. در صورت استفاده
-        از قابلیت‌های مرورگر برای آماده‌سازی یا کپی پیام،
-        اطلاعات برای همین منظور در دستگاه کاربر پردازش می‌شوند.
-      </p>
-
-    </div>
-
-    <div class="legal-box">
-
-      <h3>۲. قوانین استفاده</h3>
-
-      <p>
-        استفاده از محصولات و محتوای KIA SOLTAN باید
-        مطابق قوانین مربوطه باشد. کپی، انتشار مجدد یا
-        استفاده تجاری از محصولات بدون کسب اجازه از
-        صاحب اثر مجاز نیست.
-      </p>
-
-    </div>
-
-    <div class="legal-box">
-
-      <h3>۳. اطلاعات توسعه‌دهنده</h3>
-
-      <p>
-        نام تجاری: KIA SOLTAN<br>
-        زمینه فعالیت: توسعه بازی و برنامه‌های نرم‌افزاری<br>
-        محصول معرفی‌شده: قایم‌باشک آنلاین<br>
-        پلتفرم هدف: Android
-      </p>
-
-    </div>
-
-    <div class="legal-box">
-
-      <h3>۴. به‌روزرسانی قوانین</h3>
-
-      <p>
-        ممکن است این قوانین با اضافه شدن خدمات و
-        امکانات جدید به‌روزرسانی شوند. نسخه جدید
-        قوانین از طریق همین صفحه در دسترس خواهد بود.
+        این وب‌سایت در نسخه فعلی اطلاعات واردشده در
+        فرم تماس را در سرور یا پایگاه داده ذخیره نمی‌کند.
+        با انتخاب دکمه ارسال پیام، اطلاعات فرم از طریق
+        برنامه ایمیل دستگاه کاربر برای آماده‌سازی پیام
+        استفاده می‌شوند. ارسال پیام تنها پس از تأیید
+        کاربر در برنامه ایمیل انجام خواهد شد.
+        برای ارتباط با ما می‌توانید از ایمیل رسمی
+        proje4047@gmail.com استفاده کنید.
       </p>
 
     </div>
@@ -1159,17 +775,20 @@ footer .copyright {
       KIA <span>SOLTAN</span>
     </div>
 
-    <p>
-      توسعه بازی‌ها و برنامه‌های خلاقانه
-    </p>
-
     <div class="footer-links">
-      <a href="#home">خانه</a>
+      <a href="#home">صفحه اصلی</a>
       <a href="#about">درباره ما</a>
-      <a href="#products">محصولات</a>
       <a href="#support">پشتیبانی</a>
       <a href="#privacy">حریم خصوصی</a>
     </div>
+
+    <p>
+      ارتباط با ما:
+      <a class="email-link"
+        href="mailto:proje4047@gmail.com">
+        proje4047@gmail.com
+      </a>
+    </p>
 
     <p class="copyright">
       © <span id="year"></span> KIA SOLTAN
@@ -1181,14 +800,7 @@ footer .copyright {
 
 <script>
 
-/* تنظیمات قابل تغییر */
-
-const SITE_CONFIG = {
-  supportEmail: "",
-  storeUrl: ""
-};
-
-/* منوی موبایل */
+// تنظیم منوی موبایل
 
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
@@ -1197,115 +809,57 @@ menuBtn.addEventListener("click", () => {
   navLinks.classList.toggle("active");
 });
 
+// بستن منو پس از انتخاب بخش
+
 document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
   });
 });
 
-/* سال جاری */
+// نمایش سال جاری
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
-/* سؤالات متداول */
+// فرم پشتیبانی
 
-document.querySelectorAll(".faq-question").forEach(button => {
+document.getElementById("contactForm").addEventListener(
+  "submit",
+  function(event) {
 
-  button.addEventListener("click", () => {
+    event.preventDefault();
 
-    const item = button.parentElement;
-    const wasOpen = item.classList.contains("active");
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
 
-    document.querySelectorAll(".faq-item").forEach(other => {
-      other.classList.remove("active");
-      other.querySelector("span").textContent = "＋";
-    });
+    const note = document.getElementById("formNote");
 
-    if (!wasOpen) {
-      item.classList.add("active");
-      button.querySelector("span").textContent = "－";
+    if (!name || !email || !message) {
+      note.textContent = "لطفاً تمام قسمت‌ها را تکمیل کنید.";
+      return;
     }
 
-  });
+    const subject = "پیام جدید از وب‌سایت KIA SOLTAN";
 
-});
-
-/* فرم پشتیبانی */
-
-const contactForm = document.getElementById("contactForm");
-const formNote = document.getElementById("formNote");
-
-contactForm.addEventListener("submit", async event => {
-
-  event.preventDefault();
-
-  const name = document.getElementById("name").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const message = document.getElementById("message").value.trim();
-
-  if (!name || !email || !message) {
-    formNote.textContent = "لطفاً تمام قسمت‌ها را تکمیل کنید.";
-    return;
-  }
-
-  const subject = "پیام جدید از وب‌سایت KIA SOLTAN";
-
-  const body =
-    "نام: " + name +
-    "\nایمیل: " + email +
-    "\n\nپیام:\n" + message;
-
-  if (SITE_CONFIG.supportEmail.trim()) {
+    const body =
+      "نام: " + name +
+      "\nایمیل: " + email +
+      "\n\nمتن پیام:\n" + message;
 
     const mailto =
-      "mailto:" + encodeURIComponent(SITE_CONFIG.supportEmail) +
+      "mailto:proje4047@gmail.com" +
       "?subject=" + encodeURIComponent(subject) +
       "&body=" + encodeURIComponent(body);
 
+    note.textContent =
+      "در حال باز کردن برنامه ایمیل...";
+
     window.location.href = mailto;
 
-    formNote.textContent =
-      "برنامه ایمیل شما برای ارسال پیام باز می‌شود.";
-
-  } else {
-
-    try {
-
-      await navigator.clipboard.writeText(
-        subject + "\n\n" + body
-      );
-
-      formNote.textContent =
-        "پیام کپی شد. آدرس ایمیل پشتیبانی هنوز تنظیم نشده است.";
-
-    } catch (error) {
-
-      formNote.textContent =
-        "پیام آماده شد، اما کپی خودکار ممکن نشد. لطفاً بعداً دوباره تلاش کنید.";
-
-    }
-
   }
-
-});
-
-/* بررسی تصویر بازی */
-
-document.querySelector(".game-icon").addEventListener("error", function() {
-
-  this.style.display = "none";
-
-  const warning = document.createElement("p");
-  warning.textContent =
-    "تصویر بازی پیدا نشد. فایل hide-and-seek-icon.webp را در کنار index.html قرار دهید.";
-
-  warning.style.color = "#ffb454";
-  warning.style.textAlign = "center";
-
-  this.parentElement.appendChild(warning);
-
-});
+);
 
 </script>
 
